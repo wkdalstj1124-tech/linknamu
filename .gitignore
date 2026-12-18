@@ -1,0 +1,7 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# 환경 변수는 커밋하지 않습니다
+.env*.local
